@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "baseResume": "resumes/base/resume.tex",
+  "entries": [
+    {
+      "slug": "nice-node-aws-cx",
+      "company": "NICE",
+      "role": "Software Engineer, CX (Node.js, AWS)",
+      "location": "Pune, India",
+      "jd": "jd/nice-node-aws-cx.md",
+      "resume": "resumes/tailored/nice-node-aws-cx/resume.tex",
+      "pdf": "build/nice-node-aws-cx/Krunal Darekar - NICE.pdf",
+      "status": "applied",
+      "notes": [
+        "Emphasized Node.js, TypeScript, AWS Lambda, SQS, S3, Redis/BullMQ, MongoDB/DocumentDB.",
+        "Included 25+ interconnected microservices environment at AiSensy.",
+        "Positioned AI WhatsApp template generator as prompt-based AI workflow experience.",
+        "Avoided claiming DynamoDB, SNS, API Gateway, or Claude API experience."
+      ],
+      "applicationUrl": "",
+      "companyCareersUrl": "",
+      "followUpLinks": [
+        "follow up with someone from nice"
+      ],
+      "updatedAt": "2026-05-16T10:00:28.136Z"
+    },
+    {
+      "slug": "techdome-fullstack-sde",
+      "company": "Techdome",
+      "role": "Software Development Engineer (Full-Stack)",
+      "location": "Not specified",
+      "jd": "jd/techdome-fullstack-sde.md",
+      "resume": "resumes/tailored/techdome-fullstack-sde/resume.tex",
+      "pdf": "build/techdome-fullstack-sde/Krunal Darekar - Techdome.pdf",
+      "status": "applied",
+      "notes": [
+        "Emphasized end-to-end full-stack ownership, production SaaS features, and product engineering mindset.",
+        "Highlighted React.js, Node.js/Express, REST APIs, MongoDB/DocumentDB, PostgreSQL, Redis/BullMQ, AWS, Docker, Jenkins, and CI/CD.",
+        "Included microservices, async workflows, production debugging, and AI-assisted feature work.",
+        "Compensation fit is uncertain; ask early if contacted."
+      ],
+      "applicationUrl": "",
+      "companyCareersUrl": "",
+      "followUpLinks": [],
+      "updatedAt": "2026-05-17T04:08:29.111Z"
+    },
+    {
+      "slug": "contitech-software-engineer",
+      "company": "ContiTech",
+      "role": "Software Engineer",
+      "location": "Electronic City, Bengaluru",
+      "jd": "jd/contitech-software-engineer.md",
+      "resume": "resumes/tailored/contitech-software-engineer/resume.tex",
+      "pdf": "build/contitech-software-engineer/Krunal Darekar - ContiTech.pdf",
+      "status": "tailored",
+      "notes": [
+        "Emphasized Node.js backend, microservices, AWS, Docker, Jenkins, CI/CD, and Agile delivery.",
+        "Included 25+ interconnected microservices environment at AiSensy.",
+        "Added Amazon S3 and cloud-backed SaaS feature ownership.",
+        "Avoided claiming Angular, Terraform, SonarQube, Datadog, AppDynamics, Firebase, Fastlane, or AWS certification."
+      ],
+      "applicationUrl": "",
+      "companyCareersUrl": "",
+      "followUpLinks": [],
+      "updatedAt": "2026-05-17T04:08:29.779Z"
+    },
+    {
+      "slug": "medibuddy-backend-sde-ii",
+      "company": "MediBuddy",
+      "role": "Backend Software Development Engineer II",
+      "location": "Bengaluru, Karnataka",
+      "jd": "jd/medibuddy-backend-sde-ii.md",
+      "resume": "resumes/tailored/medibuddy-backend-sde-ii/resume.tex",
+      "pdf": "build/medibuddy-backend-sde-ii/Krunal Darekar - MediBuddy.pdf",
+      "status": "applied",
+      "notes": [
+        "Emphasized backend-first Node.js/Express REST APIs, microservices, and multimodal client API ownership.",
+        "Highlighted async messaging workflows using Redis, BullMQ, AWS Lambda, and SQS.",
+        "Connected abandoned-cart WhatsApp follow-ups and AI template generation to messaging/chatbot-adjacent experience.",
+        "Included AWS, CloudWatch, Kibana, MongoDB/DocumentDB, Redis, React dashboards, and production-scale SaaS ownership.",
+        "Avoided claiming Sails.js, RabbitMQ, SNS, RDS, ECS, EBS, Redshift, XMPP, MQTT, Socket.io, or TCP."
+      ],
+      "applicationUrl": "",
+      "companyCareersUrl": "",
+      "followUpLinks": [],
+      "updatedAt": "2026-05-17T04:08:34.746Z"
+    },
+    {
+      "slug": "american-express-software-engineer-i",
+      "company": "American Express",
+      "role": "Software Engineer I",
+      "location": "Chennai, TN",
+      "jd": "jd/american-express-software-engineer-i.md",
+      "resume": "resumes/tailored/american-express-software-engineer-i/resume.tex",
+      "pdf": "build/american-express-software-engineer-i/Krunal Darekar - American Express.pdf",
+      "status": "applied",
+      "notes": [
+        "Emphasized enterprise-ready software engineering, multi-tier applications, secure/reliable APIs, and production support.",
+        "Highlighted Node.js/Express, React.js, REST APIs, MongoDB/DocumentDB, PostgreSQL, Redis/BullMQ, AWS, Docker, Jenkins, and CI/CD.",
+        "Kept AI mentions minimal because the JD is focused on Enterprise Architecture, governance, code quality, and production environments.",
+        "Positioned NoSQL plus relational database experience and monitoring across production systems."
+      ],
+      "applicationUrl": "",
+      "companyCareersUrl": "",
+      "followUpLinks": [],
+      "updatedAt": "2026-05-17T04:08:37.395Z"
+    }
+  ]
+}

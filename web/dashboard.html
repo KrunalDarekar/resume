@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krunal Resume Applications</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --panel: #ffffff;
+      --text: #20242c;
+      --muted: #667085;
+      --line: #d9dee7;
+      --accent: #1667c7;
+      --accent-quiet: #e8f1ff;
+      --ok: #14804a;
+      --warn: #9a5b00;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--panel);
+    }
+
+    .wrap {
+      width: min(1180px, calc(100vw - 40px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 20px 0 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 4px;
+      color: var(--muted);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(100px, 1fr));
+      gap: 8px;
+      min-width: 340px;
+    }
+
+    .stat {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #fbfcff;
+    }
+
+    .stat b {
+      display: block;
+      font-size: 20px;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr 190px;
+      gap: 12px;
+      padding: 16px 0;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 9px 10px;
+      color: var(--text);
+      background: #fff;
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    main {
+      padding: 18px 0 36px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      padding: 16px;
+    }
+
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+
+    .role {
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 999px;
+      background: var(--accent-quiet);
+      color: var(--accent);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 14px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    button, .link-button {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px 10px;
+      background: #fff;
+      color: var(--text);
+      font: inherit;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    button.primary, .link-button.primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+
+    button:hover, .link-button:hover {
+      border-color: var(--accent);
+    }
+
+    .section-title {
+      margin: 14px 0 6px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin: 3px 0;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 8px;
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 8px;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      padding: 10px 12px;
+      box-shadow: 0 10px 30px rgb(16 24 40 / 14%);
+      opacity: 0;
+      transform: translateY(8px);
+      transition: 180ms ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 760px) {
+      .topbar, .controls, .two {
+        grid-template-columns: 1fr;
+        display: grid;
+      }
+
+      .stats {
+        min-width: 0;
+        width: 100%;
+      }
+
+      .wrap {
+        width: min(100vw - 24px, 1180px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <div>
+          <h1>Resume Applications</h1>
+          <div class="subtitle">JD-to-resume tracker for Krunal Darekar</div>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+      <div class="controls">
+        <input id="search" placeholder="Search company, role, notes, skills">
+        <select id="statusFilter">
+          <option value="">All statuses</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid" id="applications"></div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let mapData = null;
+
+    const statusOptions = ["draft", "tailored", "applied", "interviewing", "rejected", "offer", "archived"];
+
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function toast(message) {
+      const el = document.querySelector("#toast");
+      el.textContent = message;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    async function api(path, options = {}) {
+      const res = await fetch(path, {
+        headers: { "Content-Type": "application/json" },
+        ...options
+      });
+      if (!res.ok) {
+        const text = await res.text();
+        throw new Error(text);
+      }
+      return res.headers.get("Content-Type")?.includes("application/json") ? res.json() : res.text();
+    }
+
+    function fileUrl(path) {
+      return `/file?path=${encodeURIComponent(path)}`;
+    }
+
+    async function reveal(path) {
+      await api("/api/reveal", {
+        method: "POST",
+        body: JSON.stringify({ path })
+      });
+      toast("Revealed in Finder");
+    }
+
+    async function openFile(path) {
+      await api("/api/open", {
+        method: "POST",
+        body: JSON.stringify({ path })
+      });
+      toast("Opened file");
+    }
+
+    function renderStats(entries) {
+      const counts = entries.reduce((acc, entry) => {
+        acc[entry.status || "tracked"] = (acc[entry.status || "tracked"] || 0) + 1;
+        return acc;
+      }, {});
+      document.querySelector("#stats").innerHTML = `
+        <div class="stat"><b>${entries.length}</b><span>Total</span></div>
+        <div class="stat"><b>${counts.tailored || 0}</b><span>Tailored</span></div>
+        <div class="stat"><b>${counts.applied || 0}</b><span>Applied</span></div>
+      `;
+    }
+
+    function renderFilters(entries) {
+      const select = document.querySelector("#statusFilter");
+      const current = select.value;
+      const statuses = [...new Set([...statusOptions, ...entries.map(entry => entry.status).filter(Boolean)])];
+      select.innerHTML = `<option value="">All statuses</option>` + statuses
+        .map(status => `<option value="${escapeHtml(status)}">${escapeHtml(status)}</option>`)
+        .join("");
+      select.value = current;
+    }
+
+    function normalizedLinks(value) {
+      if (Array.isArray(value)) return value;
+      return [];
+    }
+
+    function renderCards() {
+      const query = document.querySelector("#search").value.trim().toLowerCase();
+      const status = document.querySelector("#statusFilter").value;
+      const entries = mapData.entries.filter(entry => {
+        const haystack = JSON.stringify(entry).toLowerCase();
+        return (!query || haystack.includes(query)) && (!status || entry.status === status);
+      });
+
+      renderStats(mapData.entries);
+      renderFilters(mapData.entries);
+
+      document.querySelector("#applications").innerHTML = entries.map(entry => {
+        const followUpLinks = normalizedLinks(entry.followUpLinks);
+        const notes = normalizedLinks(entry.notes);
+        const followText = followUpLinks.join("\n");
+        const notesText = notes.join("\n");
+        return `
+          <article class="card" data-slug="${escapeHtml(entry.slug)}">
+            <div class="card-head">
+              <div>
+                <h2>${escapeHtml(entry.company)}</h2>
+                <div class="role">${escapeHtml(entry.role)}</div>
+              </div>
+              <span class="badge">${escapeHtml(entry.status || "tracked")}</span>
+            </div>
+
+            <div class="meta">
+              <span>${escapeHtml(entry.location || "Location not set")}</span>
+              <span>${escapeHtml(entry.slug)}</span>
+              ${entry.updatedAt ? `<span>Updated ${new Date(entry.updatedAt).toLocaleDateString()}</span>` : ""}
+            </div>
+
+            <div class="actions">
+              <a class="link-button primary" href="${fileUrl(entry.pdf)}" target="_blank">View PDF</a>
+              <button onclick="openFile('${escapeHtml(entry.pdf)}')">Open PDF</button>
+              <button onclick="reveal('${escapeHtml(entry.pdf)}')">Show PDF in Finder</button>
+              <a class="link-button" href="${fileUrl(entry.jd)}" target="_blank">JD</a>
+              <button onclick="reveal('${escapeHtml(entry.resume)}')">Show Source</button>
+            </div>
+
+            ${entry.applicationUrl ? `<div class="section-title">Application</div><a href="${escapeHtml(entry.applicationUrl)}" target="_blank">${escapeHtml(entry.applicationUrl)}</a>` : ""}
+            ${entry.companyCareersUrl ? `<div class="section-title">Careers Page</div><a href="${escapeHtml(entry.companyCareersUrl)}" target="_blank">${escapeHtml(entry.companyCareersUrl)}</a>` : ""}
+
+            <div class="section-title">Tailoring Notes</div>
+            <ul>${notes.map(note => `<li>${escapeHtml(note)}</li>`).join("") || "<li>No notes yet</li>"}</ul>
+
+            <div class="section-title">Update Tracker</div>
+            <div class="form-grid">
+              <div class="two">
+                <select data-field="status">
+                  ${statusOptions.map(option => `<option value="${escapeHtml(option)}" ${entry.status === option ? "selected" : ""}>${escapeHtml(option)}</option>`).join("")}
+                </select>
+                <input data-field="applicationUrl" placeholder="Application link" value="${escapeHtml(entry.applicationUrl || "")}">
+              </div>
+              <input data-field="companyCareersUrl" placeholder="Company careers / job posting link" value="${escapeHtml(entry.companyCareersUrl || "")}">
+              <textarea data-field="followUpLinks" placeholder="Follow-up links, one per line">${escapeHtml(followText)}</textarea>
+              <textarea data-field="notes" placeholder="Notes, one per line">${escapeHtml(notesText)}</textarea>
+              <button class="primary" onclick="saveEntry('${escapeHtml(entry.slug)}')">Save Tracker</button>
+              <div class="small">Saves directly to data/resume-map.json.</div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function saveEntry(slug) {
+      const card = document.querySelector(`[data-slug="${CSS.escape(slug)}"]`);
+      const payload = {};
+      card.querySelectorAll("[data-field]").forEach(input => {
+        const field = input.dataset.field;
+        if (field === "followUpLinks" || field === "notes") {
+          payload[field] = input.value.split("\n").map(line => line.trim()).filter(Boolean);
+        } else {
+          payload[field] = input.value.trim();
+        }
+      });
+      await api(`/api/applications/${encodeURIComponent(slug)}`, {
+        method: "POST",
+        body: JSON.stringify(payload)
+      });
+      toast("Saved tracker");
+      await load();
+    }
+
+    async function load() {
+      mapData = await api("/api/applications");
+      renderCards();
+    }
+
+    document.querySelector("#search").addEventListener("input", renderCards);
+    document.querySelector("#statusFilter").addEventListener("change", renderCards);
+
+    load().catch(error => {
+      document.querySelector("#applications").innerHTML = `<div class="card">Failed to load dashboard: ${escapeHtml(error.message)}</div>`;
+    });
+  </script>
+</body>
+</html>

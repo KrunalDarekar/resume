@@ -1,0 +1,151 @@
+%-------------------------
+% Resume in Latex
+% Author : Krunal Darekar
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\ifPDFTeX
+  \pdfgentounicode=1
+\fi
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-1pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-3pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=2pt, parsep=0pt, topsep=4pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, parsep=0pt, topsep=0pt, partopsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+% Resume Starts
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Krunal Darekar} \\ \vspace{4pt}
+    \small +91 8779819901 $|$ \href{mailto:krunaldarekar29@gmail.com}{\underline{krunaldarekar29@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/krunal-darekar-2491a3255/}{\underline{linkedin.com/in/krunal-darekar-2491a3255}} \\ \vspace{2pt}
+    Navi Mumbai, Maharashtra
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary} \vspace{2pt}
+ \resumeSubHeadingListStart
+  \resumeItem{
+    Full-stack developer with 2+ years of hands-on experience across full-time and internship roles, including 1.5+ years as a full-time SDE. Backend-leaning engineer experienced in building scalable SaaS features, APIs, async workflows, third-party integrations, and cloud systems using Node.js, React.js, MongoDB/DocumentDB, Redis, BullMQ, AWS Lambda, SQS, EC2, and Docker. Delivered customer-facing features for a platform with 55k+ lifetime users and 17k DAU, reduced integration complaints by 80\%, and improved high-volume data workflows.
+  }
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {Associate Software Development Engineer (Full Stack MERN)}{Oct 2024 -- Present}
+  {AiSensy (Hybrid)}{}
+  \resumeItemListStart
+    \resumeItem{Delivered and maintained end-to-end SaaS features across React.js, Node.js/Express, MongoDB/DocumentDB, Redis, BullMQ, AWS Lambda, SQS, EC2, and Docker, debugging production issues using Kibana and logs.}
+    \resumeItem{Built \textbf{Saved Audiences}, helping customers save \textbf{18k+ audiences} and run \textbf{96k+ ads} with saved audiences.}
+    \resumeItem{Built an end-to-end \textbf{Google Sheets integration} with data sync and scheduled queue-based workflows using BullMQ.}
+    \resumeItem{Revamped \textbf{Shopify abandoned cart integration} using delayed BullMQ jobs, reducing customer complaints by \textbf{80\%} from ~15/day to 2--3/day.}
+    \resumeItem{Developed abandoned-cart checkout integrations for \textbf{Shiprocket}, \textbf{GoKwik}, and \textbf{Razorpay}, triggering WhatsApp follow-ups after cart drop-offs.}
+    \resumeItem{Built and launched an \textbf{AI WhatsApp template generator}, enabling ~1,500 templates/week for a platform with \textbf{55k+ lifetime users} and \textbf{17k DAU}.}
+    \resumeItem{Implemented \textbf{ACL} for internal admin dashboards and designed reliable async backend flows using Redis, BullMQ, AWS Lambda, and SQS.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Full Stack Development Intern}{May 2024 -- Oct 2024}
+  {Yardstick (Remote)}{}
+  \resumeItemListStart
+    \resumeItem{Built a full-stack MVP integrating with the \textbf{Shopify Admin API} to store orders and generate store-level business metrics.}
+    \resumeItem{Integrated the \textbf{Facebook Marketing API} for ads performance metrics and deployed backend services on \textbf{AWS EC2}.}
+    \resumeItem{Optimized data sync from 2 stores to 20+ stores with 50k+ orders each, improving throughput by \textbf{200\%}.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Write Scape} {(\href{https://write-scape.vercel.app}{Live} $|$ \href{https://github.com/KrunalDarekar/medium}{Code})} $|$ \emph{TypeScript, React.js, Hono.js, Prisma, Tailwind CSS}}{Feb 2024}
+    \resumeItemListStart
+      \resumeItem{Built a blogging platform with rich text editing, image uploads, and a responsive frontend.}
+      \resumeItem{Designed backend APIs with Hono.js and Prisma, with frontend deployment on Vercel.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Chhatrapati Shivaji Maharaj University}{Navi Mumbai, India}
+      {Bachelor of Computer Applications (8.8 CGPA)}{Aug 2021 -- Aug 2024}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=*, itemsep=1pt, parsep=0pt, topsep=1pt, partopsep=0pt]
+  \item \textbf{Programming Languages}: JavaScript, TypeScript, Bash
+  \item \textbf{Frontend}: React.js, Next.js, HTML, Tailwind CSS
+  \item \textbf{Backend}: Node.js, Express.js, Hono.js, REST APIs, Webhooks, BullMQ, Redis, Async Processing
+  \item \textbf{Databases}: MongoDB, Amazon DocumentDB, PostgreSQL, Prisma
+  \item \textbf{Cloud \& DevOps}: AWS Lambda, Amazon SQS, AWS EC2, Docker, Vercel, Cloudflare, Jenkins
+  \item \textbf{Monitoring \& Tools}: Kibana, AWS CloudWatch, Git, GitHub, Jenkins
+\end{itemize}
+
+\end{document}
